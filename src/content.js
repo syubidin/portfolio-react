@@ -30,11 +30,11 @@ const SITE = {
       stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Prisma 6", "PostgreSQL", "Three.js", "GSAP", "Zod", "Cloudinary"],
       image: "assets/projects/techrevive.png",
       preview: "assets/projects/techrevive.mp4",
-      demo: "",
+      demo: "https://techrevive-demo.vercel.app",
       repo: "https://github.com/syubidin/techrevive",
       caseStudy: {
         role: "Lead Full Stack Developer & Systems Architect",
-        timeline: "Dec 2026",
+        timeline: "Nov 2026 - Dec 2026",
         overview: "TechRevive transforms informal chat-and-spreadsheet second-hand electronics sales into a structured, transparent commerce platform without forcing a payment gateway on customers who prefer human consultation. Every unit goes through a Check QC pipeline, carries an honest A/B/C grade and 1-month warranty, and flows seamlessly from WhatsApp inquiry to public order tracking, invoice sharing, and post-delivery reviews.",
         challenges: [
           "Structuring multi-attribute hardware sales (RAM, storage, CPU, condition, A/B/C grading) into a fast storefront without adding payment gateway checkout friction.",
@@ -282,7 +282,7 @@ const SITE = {
   },
 
   certs: [
-    { name: "Build an AI Agent", issuer: "IBM", year: "2026", doc: "assets/certs/build-an-ai-agent.pdf"},
+    { name: "Build an AI Agent", issuer: "IBM", year: "2026", doc: "assets/certs/build-an-ai-agent.pdf" },
     { name: "Associate Data Scientist", issuer: "Institut Teknologi Bandung", year: "2023", doc: "assets/certs/associate-data-scientist.pdf" },
     { name: "TOEIC Certification (945)", issuer: "Educational Testing Service", year: "2026", id: "1992618", doc: "assets/certs/toeic.pdf" },
     { name: "Junior Web Developer", issuer: "BNSP", year: "2023", id: "620902513300467052023", doc: "assets/certs/bnsp-junior-web-dev.pdf" },
