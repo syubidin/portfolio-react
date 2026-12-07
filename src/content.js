@@ -24,6 +24,41 @@ const SITE = {
   projects: [
     {
       year: "2026",
+      category: "Freelance",
+      title: "TechRevive: Refurbished Tech Storefront & Back-Office",
+      text: "A bilingual (ID/EN), WhatsApp-assisted e-commerce storefront and admin back-office built for a Jabodetabek refurbished electronics reseller. Features spec-aware catalog filtering, typo-tolerant pg_trgm search, public order tracking with warranty claims and buyer reviews, plus an RBAC admin suite with zero-dependency Excel import and an automated pricing engine.",
+      stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Prisma 6", "PostgreSQL", "Three.js", "GSAP", "Zod", "Cloudinary"],
+      image: "assets/projects/techrevive.png",
+      preview: "assets/projects/techrevive.mp4",
+      demo: "",
+      repo: "https://github.com/syubidin/techrevive",
+      caseStudy: {
+        role: "Lead Full Stack Developer & Systems Architect",
+        timeline: "Dec 2026",
+        overview: "TechRevive transforms informal chat-and-spreadsheet second-hand electronics sales into a structured, transparent commerce platform without forcing a payment gateway on customers who prefer human consultation. Every unit goes through a Check QC pipeline, carries an honest A/B/C grade and 1-month warranty, and flows seamlessly from WhatsApp inquiry to public order tracking, invoice sharing, and post-delivery reviews.",
+        challenges: [
+          "Structuring multi-attribute hardware sales (RAM, storage, CPU, condition, A/B/C grading) into a fast storefront without adding payment gateway checkout friction.",
+          "Delivering typo-tolerant product discovery and side-by-side unit comparison while keeping public pages cached and responsive on shared/budget hosting.",
+          "Supporting bulk inventory onboarding via Excel and CSV templates without heavyweight spreadsheet dependencies or partial-import data corruption.",
+          "Enforcing strict security, RBAC, and media storage hygiene across public tracking/review/warranty flows and multi-role admin operations."
+        ],
+        solutions: [
+          "Built a bilingual (/id, /en) Next.js 15 App Router storefront with URL-synced spec filters, a 4-step Needs Finder, up-to-4-unit comparison, and pre-filled WhatsApp inquiry links.",
+          "Implemented public order tracking (order code + WhatsApp verification) with a milestone stepper, shareable invoices, moderated buyer reviews (aggregateRating JSON-LD), and warranty claim tracking.",
+          "Engineered a dependency-free .xlsx reader and writer on node:zlib with zip-bomb limits, styled dropdown templates, dry-run validation, and all-or-nothing database commits alongside a Rp 1.000-rounded pricing engine.",
+          "Hardened authentication and forms using jose JWTs in __Host- cookies, Argon2 password hashing, per-request CSP nonces on admin/API routes, Cloudflare Turnstile, Zod validation, and server-side RBAC with Audit Logs.",
+          "Optimized performance with ISR (unstable_cache) and centralized storefront revalidation, SQL-level WIB monthly aggregations for Chart.js, Cloudinary content-hash deduplication with PNG/WebP alpha-channel sniffing, and lazy-loaded Three.js/GSAP/anime.js motion."
+        ],
+        highlights: [
+          "171 automated unit and integration tests passing on Node's built-in test runner (node --test)",
+          "Zero-dependency Excel import/export engine with zip-bomb limits and atomic all-or-nothing transactions",
+          "Typo-tolerant PostgreSQL pg_trgm search, 4-unit comparison, order tracking, warranty claims, and verified buyer reviews",
+          "Multi-role RBAC back-office (Admin/Developer, Owner, Staff) with SLA alerts, scheduled cron maintenance, and full audit logging"
+        ]
+      }
+    },
+    {
+      year: "2026",
       category: "Independent",
       title: "TETHER: Telemetry Integrity Gate",
       text: "A lightweight, CPU-first motorsport telemetry integrity prototype combining a compact Random Forest classifier, deterministic dropout/stuck rules, trusted cross-sensor baseline verification, and real-time streaming packet ingestion. Identifies when sensor signals may no longer be reliable before they reach downstream engineering decisions.",
@@ -242,7 +277,7 @@ const SITE = {
   kit: {
     "Front of house": ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Tailwind", "React", "Next.js", "Flutter", "Responsive design", "SDLC"],
     "Back of house": ["Java 17", "Spring Boot 3", "PHP", "CodeIgniter", "Laravel", "Python", "C++", "Node.js basics"],
-    "Data and APIs": ["PostgreSQL", "MySQL", "Flyway", "Supabase", "Double-Entry Ledger", "Schema design", "REST APIs", "Google Gemini AI"],
+    "Data and APIs": ["PostgreSQL", "MySQL", "Prisma", "Flyway", "Supabase", "Double-Entry Ledger", "Schema design", "REST APIs", "Google Gemini AI"],
     "Workshop": ["Git", "Docker", "JaCoCo", "Postman", "Swagger / OpenAPI", "Figma", "Linux basics", "GSAP", "AI-assisted development"]
   },
 
